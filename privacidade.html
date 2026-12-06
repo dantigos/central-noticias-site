@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade | Central de Notícias Virais</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav aria-label="Navegação principal">
+<a href="index.html">Início</a>
+<a href="privacidade.html">Privacidade</a>
+<a href="termos.html">Termos de Uso</a>
+</nav></header>
+<main><h1>Política de Privacidade</h1>
+<p class="lead">Esta política descreve o tratamento de dados pela Central de Notícias Virais e pelo seu site público.</p>
+<h2>Dados e finalidade</h2>
+<ul>
+<li><strong>Google Planilhas.</strong> O robô lê a planilha configurada para identificar pautas, links de origem, manchetes, verificações, autorizações, evidências, créditos e andamento. Grava informações de produção, como status e referência ao vídeo editado.</li>
+<li><strong>Google Drive.</strong> O robô lê os vídeos de origem indicados na planilha quando armazenados no Drive e grava os MP4 editados na pasta de destino configurada.</li>
+<li><strong>Permissões Google.</strong> A integração precisa ler e gravar no Google Planilhas e ler os arquivos de origem e gravar o resultado no Google Drive. Essas operações servem à produção de vídeos autorizados.</li>
+</ul>
+<h2>Processamento e armazenamento</h2>
+<p>O robô é projetado para executar no GitHub Actions do repositório privado. O material em edição é processado em arquivos temporários durante a execução. O vídeo final fica no Google Drive, e o registro editorial e a referência do resultado ficam no Google Planilhas, sob gestão do operador do projeto.</p>
+<p>A configuração prevê guardar a credencial da automação exclusivamente no GitHub Secrets do repositório privado. O site público contém apenas informações institucionais. Ele não solicita acesso à conta Google, não tem formulário e não inclui scripts de análise. A hospedagem pelo GitHub Pages registra endereços IP para fins de segurança, conforme a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaração de Privacidade do GitHub</a>.</p>
+<h2>Uso e compartilhamento</h2>
+<p>Os dados do Google são usados para executar as funções editoriais descritas nesta política. A automação utiliza Google e GitHub como provedores de armazenamento e processamento. Os dados obtidos das APIs não são vendidos nem usados para publicidade. O uso desses dados segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados de Usuários dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
+<h2>Revogação e exclusão</h2>
+<p>O titular da conta pode revogar o acesso nas <a href="https://myaccount.google.com/connections">conexões da Conta Google</a>. A revogação impede novos acessos pelo robô e não apaga arquivos ou registros já gravados. A remoção desses dados é feita pelo operador com acesso à planilha e à pasta do projeto.</p>
+</main>
+<footer>Central de Notícias Virais</footer>
+</body>
+</html>
